@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore Student Project</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Tag Selector */
+        table {
+            background-color: #ffffff;
+        }
+        /* Class Selector for table header */
+        .custom-table-header {
+            background-color: #343a40;
+            color: white;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">TechStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Laptops</a></li>
+                            <li><a class="dropdown-item" href="#">Smartphones</a></li>
+                            <li><a class="dropdown-item" href="#">Accessories</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#specs">Specs Table</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html" target="_blank">Checkout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="text-center text-white pt-5">
+        <div class="container">
+            <h1 style="font-size: 50px; text-decoration: underline;">Future Tech Store</h1>
+            <p>Welcome to my e-commerce web page project.</p>
+            <br>
+            <a href="#products" class="btn btn-warning">Go to Products</a>
+        </div>
+    </header>
+
+    <section id="products" class="container mt-5">
+        <h2>Featured Products</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card product-card mb-4">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Laptop">
+                    <div class="card-body">
+                        <h5>Pro Laptop</h5>
+                        <p>Best laptop for students.</p>
+                        <ul>
+                            <li>16GB RAM</li>
+                            <li>Fast Processor</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">$999.00</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card mb-4">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Phone">
+                    <div class="card-body">
+                        <h5>Smart Phone</h5>
+                        <p>Latest model available.</p>
+                        <ul>
+                            <li>Great Camera</li>
+                            <li>Long Battery</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">$799.00</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card product-card mb-4">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Headphones">
+                    <div class="card-body">
+                        <h5>Headphones</h5>
+                        <p>Noise cancelling audio.</p>
+                        <ul>
+                            <li>Wireless</li>
+                            <li>Bluetooth</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">$199.00</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="container mt-5">
+        <h2>Specifications</h2>
+        <table class="table table-bordered">
+            <thead class="custom-table-header">
+                <tr>
+                    <th>Device</th>
+                    <th>Storage</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Laptop</td>
+                    <td>512GB</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>Phone</td>
+                    <td>128GB</td>
+                    <td>Medium</td>
+                </tr>
+                <tr>
+                    <td>Headphones</td>
+                    <td>N/A</td>
+                    <td>Low</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="register" class="container mt-5 mb-5">
+        <h3>Registration Form</h3>
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Full Name:</label>
+                <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email Address:</label>
+                <input type="email" class="form-control" placeholder="Enter email">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Select Category:</label>
+                <select class="form-control">
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <input type="checkbox">
+                <label>I agree to terms and conditions</label>
+            </div>
+
+            <button type="submit" class="btn btn-success">Submit Form</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+        </form>
+    </section>
+
+    <footer class="bg-dark text-white text-center p-3">
+        <p>Designed by Aarush &copy; 2024</p>
+        <p><a href="#top" style="color: pink;">Scroll to top</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
